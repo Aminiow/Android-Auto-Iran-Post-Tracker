@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- spacing scale -->
+    <dimen name="sp_2">2dp</dimen>
+    <dimen name="sp_4">4dp</dimen>
+    <dimen name="sp_6">6dp</dimen>
+    <dimen name="sp_8">8dp</dimen>
+    <dimen name="sp_10">10dp</dimen>
+    <dimen name="sp_12">12dp</dimen>
+    <dimen name="sp_14">14dp</dimen>
+    <dimen name="sp_16">16dp</dimen>
+    <dimen name="sp_18">18dp</dimen>
+    <dimen name="sp_20">20dp</dimen>
+    <dimen name="sp_24">24dp</dimen>
+    <dimen name="sp_28">28dp</dimen>
+    <dimen name="sp_32">32dp</dimen>
+
+    <!-- radii -->
+    <dimen name="rd_field">14dp</dimen>
+    <dimen name="rd_card">20dp</dimen>
+    <dimen name="rd_sheet">28dp</dimen>
+    <dimen name="rd_pill">999dp</dimen>
+
+    <!-- component sizes -->
+    <dimen name="h_button">50dp</dimen>
+    <dimen name="h_field">56dp</dimen>
+    <dimen name="h_icon_btn">40dp</dimen>
+    <dimen name="h_step_icon">34dp</dimen>
+    <dimen name="h_event_dot">34dp</dimen>
+    <dimen name="w_content_max">880dp</dimen>
+
+    <!-- type scale -->
+    <dimen name="ts_display">27sp</dimen>
+    <dimen name="ts_title">19sp</dimen>
+    <dimen name="ts_subtitle">15sp</dimen>
+    <dimen name="ts_body">14sp</dimen>
+    <dimen name="ts_label">12sp</dimen>
+    <dimen name="ts_caption">11sp</dimen>
+    <dimen name="ts_micro">10sp</dimen>
+    <dimen name="ts_code">13sp</dimen>
+
+    <!-- motion -->
+    <integer name="anim_fast">160</integer>
+    <integer name="anim_base">260</integer>
+    <integer name="anim_slow">380</integer>
+    <integer name="anim_sheet">420</integer>
+</resources>

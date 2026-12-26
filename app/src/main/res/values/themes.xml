@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- =============================================================== -->
+    <!--  ONE theme for the whole app. Light / Dark is chosen with      -->
+    <!--  AppCompatDelegate.setDefaultNightMode(), never by swapping    -->
+    <!--  theme ids, so every @color token resolves through the         -->
+    <!--  -night qualifier instead.                                     -->
+    <!-- =============================================================== -->
+    <style name="Theme.PostTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- brand mapping -->
+        <item name="colorPrimary">@color/navy_800</item>
+        <item name="colorOnPrimary">@color/pt_on_brand</item>
+        <item name="colorPrimaryContainer">@color/navy_100</item>
+        <item name="colorOnPrimaryContainer">@color/navy_900</item>
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorOnSecondary">@color/gold_ink</item>
+        <item name="colorSecondaryContainer">@color/gold_soft</item>
+        <item name="colorOnSecondaryContainer">@color/gold_ink</item>
+        <item name="colorTertiary">@color/navy_600</item>
+        <item name="colorOnTertiary">@color/pt_on_brand</item>
+
+        <!-- surfaces -->
+        <item name="android:colorBackground">@color/pt_bg</item>
+        <item name="colorOnBackground">@color/pt_text</item>
+        <item name="colorSurface">@color/pt_surface</item>
+        <item name="colorOnSurface">@color/pt_text</item>
+        <item name="colorSurfaceVariant">@color/pt_surface_alt</item>
+        <item name="colorOnSurfaceVariant">@color/pt_text_muted</item>
+        <item name="colorSurfaceContainerHighest">@color/pt_surface_sunken</item>
+        <item name="colorOutline">@color/pt_outline</item>
+        <item name="colorOutlineVariant">@color/pt_outline_soft</item>
+        <item name="android:windowBackground">@color/pt_bg</item>
+
+        <!-- system bars -->
+        <item name="android:statusBarColor">@color/pt_bg</item>
+        <item name="android:navigationBarColor">@color/pt_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- shape -->
+        <item name="shapeAppearanceSmallComponent">@style/Shape.PT.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.PT.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.PT.Large</item>
+
+        <!-- type -->
+        <item name="textAppearanceDisplayLarge">@style/TextAppearance.PT.Display</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.PT.Title</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.PT.Subtitle</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.PT.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.PT.Body</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.PT.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.PT.Caption</item>
+
+        <!-- component defaults -->
+        <item name="materialButtonStyle">@style/Widget.PT.Button.Tonal</item>
+        <item name="textInputStyle">@style/Widget.PT.TextInput</item>
+        <item name="chipStyle">@style/Widget.PT.Chip.Filter</item>
+        <item name="materialCardViewStyle">@style/Widget.PT.Card</item>
+        <item name="bottomSheetDialogTheme">@style/Theme.PT.BottomSheet</item>
+        <item name="materialAlertDialogTheme">@style/Theme.PT.Dialog</item>
+
+        <!-- motion -->
+        <item name="android:windowAnimationStyle">@style/Animation.PT.Activity</item>
+    </style>
+
+    <style name="Animation.PT.Activity" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/pt_fade_slide_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/pt_fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/pt_fade_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/pt_fade_slide_out</item>
+    </style>
+
+    <!-- bottom sheets: rounded top corners, grab handle, slower slide -->
+    <style name="Theme.PT.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.PT.BottomSheet</item>
+        <item name="android:navigationBarColor">@color/pt_surface</item>
+    </style>
+
+    <style name="Widget.PT.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/pt_surface</item>
+        <item name="shapeAppearance">@style/Shape.PT.Sheet</item>
+        <item name="android:layoutAnimation">@anim/pt_sheet_items</item>
+    </style>
+
+    <!-- dialogs -->
+    <style name="Theme.PT.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog.Centered">
+        <item name="alertDialogStyle">@style/Widget.PT.AlertDialog</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.PT.Button.Text</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.PT.Button.Text</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.PT.Button.Text</item>
+        <item name="android:background">@color/pt_surface</item>
+    </style>
+
+    <style name="Widget.PT.AlertDialog" parent="MaterialAlertDialog.Material3">
+        <item name="shapeAppearance">@style/Shape.PT.Dialog</item>
+        <item name="backgroundInsetStart">@dimen/sp_24</item>
+        <item name="backgroundInsetEnd">@dimen/sp_24</item>
+    </style>
+
+</resources>

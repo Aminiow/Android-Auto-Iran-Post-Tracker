@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Dark palette: same theme id, night-qualified overrides only. -->
+    <style name="Theme.PostTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/navy_600</item>
+        <item name="colorOnPrimary">#FFF2F7FF</item>
+        <item name="colorPrimaryContainer">@color/navy_800</item>
+        <item name="colorOnPrimaryContainer">@color/pt_text</item>
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorOnSecondary">@color/gold_ink</item>
+        <item name="colorSecondaryContainer">@color/gold_soft</item>
+        <item name="colorOnSecondaryContainer">@color/gold_bright</item>
+        <item name="colorTertiary">@color/navy_500</item>
+        <item name="colorOnTertiary">#FFF2F7FF</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@color/pt_bg</item>
+        <item name="android:navigationBarColor">@color/pt_surface</item>
+    </style>
+
+</resources>

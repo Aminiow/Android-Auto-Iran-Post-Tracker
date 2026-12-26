@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/dialogRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/sp_20"
+    android:paddingTop="@dimen/sp_18"
+    android:paddingEnd="@dimen/sp_20"
+    android:paddingBottom="@dimen/sp_18">
+    <ImageView
+        android:id="@+id/btnDismiss"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_gravity="top|end"
+        android:background="@drawable/rp_oval"
+        android:clickable="true"
+        android:contentDescription="@string/cd_close"
+        android:padding="7dp"
+        android:src="@drawable/ic_close"
+        app:tint="@color/pt_on_brand_muted" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <FrameLayout
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_tile_gold">
+            <ImageView
+                android:layout_width="23dp"
+                android:layout_height="23dp"
+                android:layout_gravity="center"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_shield_key"
+                app:tint="@color/gold_deep" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/sp_12"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/captcha_title"
+                android:textAppearance="@style/TextAppearance.PT.Kicker"
+                android:textColor="@color/gold_deep" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/captcha_title"
+                android:textAppearance="@style/TextAppearance.PT.Title"
+                android:textColor="@color/pt_text" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/btnDismiss"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/rp_oval"
+            android:clickable="true"
+            android:contentDescription="@string/cd_close"
+            android:padding="7dp"
+            android:src="@drawable/ic_close"
+            app:tint="@color/pt_text_faint" />
+    </LinearLayout>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_6"
+        android:text="@string/captcha_body"
+        android:textAppearance="@style/TextAppearance.PT.Caption"
+        android:textColor="@color/pt_text_muted" />
+    <LinearLayout
+        android:id="@+id/captchaFrame"
+        android:layout_width="match_parent"
+        android:layout_height="132dp"
+        android:layout_marginTop="@dimen/sp_12"
+        android:background="@drawable/bg_captcha_frame"
+        android:gravity="center"
+        android:orientation="vertical">
+        <ImageView
+            android:id="@+id/captchaImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/captcha_title"
+            android:padding="@dimen/sp_8"
+            android:scaleType="fitCenter"
+            android:visibility="gone" />
+        <WebView
+            android:id="@+id/captchaWeb"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+        <ProgressBar
+            android:id="@+id/captchaLoading"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:indeterminateTint="@color/navy_700" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_8"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <ImageView
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:contentDescription="@string/captcha_title"
+            android:src="@drawable/ic_clock"
+            app:tint="@color/st_stopped" />
+        <TextView
+            android:id="@+id/captchaCountdown"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/sp_6"
+            android:layout_weight="1"
+            android:textAppearance="@style/TextAppearance.PT.Label"
+            android:textColor="@color/st_stopped"
+            android:textSize="11sp" />
+        <TextView
+            android:id="@+id/btnCaptchaRefresh"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/rp_pill"
+            android:clickable="true"
+            android:focusable="true"
+            android:drawablePadding="4dp"
+            android:gravity="center"
+            android:paddingStart="@dimen/sp_10"
+            android:paddingEnd="@dimen/sp_10"
+            android:text="@string/captcha_refresh"
+            android:textAppearance="@style/TextAppearance.PT.Label"
+            android:textColor="@color/brand_text"
+            android:textSize="11sp"
+            android:visibility="gone" />
+    </LinearLayout>
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/captchaBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_4"
+        app:indicatorColor="@color/st_stopped"
+        app:trackColor="@color/pt_surface_sunken"
+        app:trackCornerRadius="4dp"
+        app:trackThickness="4dp" />    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/captchaLayout"
+        style="@style/Widget.PT.TextInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_10"
+        android:hint="@string/captcha_field"
+        app:startIconDrawable="@drawable/ic_key">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/captchaField"
+            style="@style/Widget.PT.EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:imeOptions="actionDone"
+            android:inputType="number"
+            android:maxLength="12"
+            android:maxLines="1"
+            android:textDirection="ltr" />
+    </com.google.android.material.textfield.TextInputLayout>        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/sp_18"
+            android:gravity="end"
+            android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCaptchaLater"
+            style="@style/Widget.PT.Button.Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/captcha_later" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCaptchaSubmit"
+                style="@style/Widget.PT.Button.Gold"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/captcha_submit" />
+        </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- route arc travelled by the parcel -->
+    <path
+        android:pathData="M30,44 C34,25 74,25 78,44"
+        android:strokeWidth="5.4" android:strokeColor="#FFFFC107"
+        android:strokeLineCap="round" android:fillColor="#00000000" />
+    <!-- origin dot -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M30,44 m-4.2,0 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0" />
+    <!-- destination pin -->
+    <path android:fillColor="#FFFFD75E"
+        android:pathData="M78,44 m-5.6,0 a5.6,5.6 0 1,0 11.2,0 a5.6,5.6 0 1,0 -11.2,0" />
+    <path android:fillColor="#FF2F7CC4"
+        android:pathData="M78,44 m-2.1,0 a2.1,2.1 0 1,0 4.2,0 a2.1,2.1 0 1,0 -4.2,0" />
+    <!-- envelope -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M31,52 h46 a7,7 0 0,1 7,7 v20 a7,7 0 0,1 -7,7 h-46 a7,7 0 0,1 -7,-7 v-20 a7,7 0 0,1 7,-7 z" />
+    <path
+        android:pathData="M27,58 L54,73 L81,58"
+        android:strokeWidth="5.4" android:strokeColor="#FF002045"
+        android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" />
+    <path android:fillColor="#FF12946B"
+        android:pathData="M69,79 m-4.6,0 a4.6,4.6 0 1,0 9.2,0 a4.6,4.6 0 1,0 -9.2,0" />
+    <path
+        android:pathData="M66.6,79 l1.9,2 l3.1,-3.4"
+        android:strokeWidth="1.8" android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" />
+</vector>

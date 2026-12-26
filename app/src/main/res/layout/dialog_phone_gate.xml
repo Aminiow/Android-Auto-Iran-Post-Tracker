@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/dialogRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/sp_20"
+    android:paddingTop="@dimen/sp_18"
+    android:paddingEnd="@dimen/sp_20"
+    android:paddingBottom="@dimen/sp_18">
+    <ImageView
+        android:id="@+id/btnDismiss"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_gravity="top|end"
+        android:background="@drawable/rp_oval"
+        android:clickable="true"
+        android:contentDescription="@string/cd_close"
+        android:padding="7dp"
+        android:src="@drawable/ic_close"
+        app:tint="@color/pt_on_brand_muted" />
+
+    <FrameLayout
+        android:layout_width="62dp"
+        android:layout_height="62dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/bg_tile_gold">
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_gravity="center"
+            android:contentDescription="@string/phone_gate_kicker"
+            android:src="@drawable/ic_phone"
+            app:tint="@color/gold_deep" />
+    </FrameLayout>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_12"
+        android:gravity="center"
+        android:text="@string/phone_gate_kicker"
+        android:textAppearance="@style/TextAppearance.PT.Kicker"
+        android:textColor="@color/gold_deep" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_2"
+        android:gravity="center"
+        android:text="@string/phone_gate_title"
+        android:textAppearance="@style/TextAppearance.PT.Title"
+        android:textColor="@color/pt_text" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_4"
+        android:gravity="center"
+        android:text="@string/phone_gate_warn"
+        android:textAppearance="@style/TextAppearance.PT.Caption"
+        android:textColor="@color/notice_warn_fg"
+        android:background="@drawable/bg_notice_warn"
+        android:padding="@dimen/sp_8" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_12"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/phone_gate_parcel"
+            android:textAppearance="@style/TextAppearance.PT.Caption"
+            android:textColor="@color/pt_text_faint" />
+        <TextView
+            android:id="@+id/gateCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/sp_6"
+            android:layout_weight="1"
+            android:ellipsize="middle"
+            android:singleLine="true"
+            android:textAppearance="@style/TextAppearance.PT.Code"
+            android:textColor="@color/brand_text" />
+    </LinearLayout>    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/gateMobileLayout"
+        style="@style/Widget.PT.TextInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_10"
+        android:hint="09xxxxxxxxx"
+        app:counterEnabled="true"
+        app:counterMaxLength="11"
+        app:startIconDrawable="@drawable/ic_phone">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/gateMobileField"
+            style="@style/Widget.PT.EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:imeOptions="actionDone"
+            android:inputType="phone"
+            android:maxLength="15"
+            android:maxLines="1"
+            android:textDirection="ltr" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/gateShowMobile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_4"
+        android:checked="true"
+        android:text="@string/switch_show_mobile" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_16"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGateSubmit"
+            style="@style/Widget.PT.Button.Gold"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/phone_gate_submit"
+            app:icon="@drawable/ic_receipt" />
+        <ProgressBar
+            android:id="@+id/gateProgress"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginStart="@dimen/sp_10"
+            android:indeterminateTint="@color/navy_700"
+            android:visibility="gone" />
+    </LinearLayout></LinearLayout>

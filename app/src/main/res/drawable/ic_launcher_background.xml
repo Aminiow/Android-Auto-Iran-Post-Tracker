@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fixed hex palette on purpose: the launcher renders this outside the app theme. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:endColor="#FF0A4A8A"
+                android:startColor="#FF001B3C"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item android:gravity="top|end">
+        <shape android:shape="oval">
+            <size android:width="120dp" android:height="120dp" />
+            <gradient
+                android:centerColor="#26FFC107"
+                android:endColor="#00FFC107"
+                android:gradientRadius="72dp"
+                android:startColor="#59FFD75E"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+<LinearLayout
+    android:id="@+id/sheetRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/sp_16"
+    android:paddingEnd="@dimen/sp_16"
+    android:paddingBottom="@dimen/sp_18">
+
+    <View
+        android:layout_width="42dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/sp_10"
+        android:layout_marginBottom="@dimen/sp_6"
+        android:background="@drawable/bg_sheet_handle" />
+
+    <TextView
+        android:id="@+id/logKicker"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/notify_page_kicker"
+        android:textAppearance="@style/TextAppearance.PT.Kicker"
+        android:textColor="@color/gold_deep" />
+    <TextView
+        android:id="@+id/logTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/notify_page_title"
+        android:textAppearance="@style/TextAppearance.PT.Title"
+        android:textColor="@color/pt_text" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/logStatusCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_12"
+        app:cardCornerRadius="@dimen/rd_card"
+        app:cardElevation="0dp"
+        app:strokeWidth="1dp"
+        app:strokeColor="@color/pt_outline_soft">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/sp_12">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:baselineAligned="false"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/logStatusIcon"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@string/notify_page_title"
+                    android:src="@drawable/ic_bell"
+                    app:tint="@color/st_delivered" />
+                <TextView
+                    android:id="@+id/logStatusTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/sp_10"
+                    android:layout_weight="1"
+                    android:text="@string/notify_on_title"
+                    android:textAppearance="@style/TextAppearance.PT.Subtitle"
+                    android:textColor="@color/pt_text" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/logStatusBody"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_4"
+                android:text="@string/notify_explainer"
+                android:textAppearance="@style/TextAppearance.PT.Caption"
+                android:textColor="@color/pt_text_muted" />
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/logSwitch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_8"
+                android:text="@string/notify_switch" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNotifSettings"
+                style="@style/Widget.PT.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_8"
+                android:text="@string/notify_open_settings"
+                app:icon="@drawable/ic_chevron_end" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/logBatteryCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_10"
+        android:visibility="gone"
+        app:cardCornerRadius="@dimen/rd_card"
+        app:cardElevation="0dp"
+        app:strokeWidth="1dp"
+        app:strokeColor="@color/pt_outline_soft">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/sp_12">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:baselineAligned="false"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/logBatteryIcon"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@string/bg_title"
+                    android:src="@drawable/ic_battery_alert"
+                    app:tint="@color/st_expired" />
+                <TextView
+                    android:id="@+id/logBatteryTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/sp_10"
+                    android:layout_weight="1"
+                    android:text="@string/bg_title"
+                    android:textAppearance="@style/TextAppearance.PT.Subtitle"
+                    android:textColor="@color/pt_text" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/logBatteryBody"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_4"
+                android:text="@string/bg_body"
+                android:textAppearance="@style/TextAppearance.PT.Caption"
+                android:textColor="@color/pt_text_muted" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBatterySettings"
+                style="@style/Widget.PT.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_8"
+                android:text="@string/bg_enable"
+                app:icon="@drawable/ic_chevron_end" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <HorizontalScrollView
+        android:id="@+id/logLevelScroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_12"
+        android:clipToPadding="false"
+        android:scrollbars="none"
+        android:visibility="gone">
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/logLevelGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:singleLine="true"
+            app:singleSelection="true" />
+    </HorizontalScrollView>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="420dp"
+        android:layout_marginTop="@dimen/sp_12">
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/sheetScroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_notice_info"
+            android:clipToPadding="false"
+            android:padding="@dimen/sp_10"
+            android:scrollbars="vertical">
+            <LinearLayout
+                android:id="@+id/logColumn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </androidx.core.widget.NestedScrollView>
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/fabLogTop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:layout_margin="@dimen/sp_12"
+            android:contentDescription="@string/scroll_top"
+            android:src="@drawable/ic_scroll_top"
+            android:visibility="gone"
+            app:backgroundTint="@color/navy_800"
+            app:fabSize="mini"
+            app:tint="@color/gold" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_14"
+        android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogCopy"
+            style="@style/Widget.PT.Button.Tonal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/notify_copy"
+            app:icon="@drawable/ic_copy" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogClear"
+            style="@style/Widget.PT.Button.Danger"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/sp_8"
+            android:layout_weight="1"
+            android:text="@string/clear"
+            app:icon="@drawable/ic_trash" />
+    </LinearLayout>
+</LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/sheetToast"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/sp_8" />
+</FrameLayout>

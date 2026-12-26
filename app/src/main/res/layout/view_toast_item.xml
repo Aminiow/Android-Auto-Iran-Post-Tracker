@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/toastCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/sp_14"
+    android:layout_marginEnd="@dimen/sp_14"
+    android:layout_marginBottom="@dimen/sp_8"
+    app:cardBackgroundColor="@color/toast_bg"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="8dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="@color/toast_outline"
+>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/sp_12">
+            <FrameLayout
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_pill_glass">
+                <ImageView
+                    android:id="@+id/toastIcon"
+                    android:layout_width="21dp"
+                    android:layout_height="21dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/app_name"
+                    android:src="@drawable/ic_info_circle" />
+            </FrameLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/sp_10"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/toastTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/toast_info"
+                    android:textAppearance="@style/TextAppearance.PT.Label"
+                    android:textColor="@color/toast_text" />
+                <TextView
+                    android:id="@+id/toastBody"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:maxLines="4"
+                    android:textAppearance="@style/TextAppearance.PT.Caption"
+                    android:textColor="@color/toast_muted" />
+            </LinearLayout>
+            <ImageView
+                android:id="@+id/toastClose"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/rp_pill"
+                android:clickable="true"
+                android:contentDescription="@string/cd_close"
+                android:padding="6dp"
+                android:src="@drawable/ic_close"
+                app:tint="@color/toast_text" />
+        </LinearLayout>
+        <View
+            android:id="@+id/toastBar"
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:layout_gravity="bottom"
+            android:background="@color/gold" />
+</com.google.android.material.card.MaterialCardView>

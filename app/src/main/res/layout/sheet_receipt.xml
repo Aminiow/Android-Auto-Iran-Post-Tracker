@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/sheetScroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+    <LinearLayout
+        android:id="@+id/sheetRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/sp_16"
+        android:paddingEnd="@dimen/sp_16"
+        android:paddingBottom="@dimen/sp_18">
+    <View
+        android:layout_width="42dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/sp_10"
+        android:layout_marginBottom="@dimen/sp_6"
+        android:background="@drawable/bg_sheet_handle" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <FrameLayout
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:background="@drawable/bg_tile_gold">
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/receipt_kicker"
+                    android:src="@drawable/ic_receipt"
+                    app:tint="@color/gold_deep" />
+            </FrameLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/sp_12"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/receipt_kicker"
+                    android:textAppearance="@style/TextAppearance.PT.Kicker"
+                    android:textColor="@color/gold_deep" />
+                <TextView
+                    android:id="@+id/receiptCode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="middle"
+                    android:singleLine="true"
+                    android:textAppearance="@style/TextAppearance.PT.Subtitle"
+                    android:textColor="@color/pt_text"
+                    android:textDirection="ltr" />
+                <TextView
+                    android:id="@+id/receiptAccept"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.PT.Caption"
+                    android:textColor="@color/pt_text_muted" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/receiptLoading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/sp_16"
+            android:background="@drawable/bg_notice_info"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/sp_12">
+            <ProgressBar
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:indeterminateTint="@color/notice_info_fg" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/sp_10"
+                android:layout_weight="1"
+                android:text="@string/receipt_loading"
+                android:textAppearance="@style/TextAppearance.PT.Body"
+                android:textColor="@color/notice_info_fg" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/receiptError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/sp_16"
+            android:background="@drawable/bg_notice_danger"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/sp_12"
+            android:visibility="gone">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="@string/toast_error"
+                android:src="@drawable/ic_x_circle"
+                app:tint="@color/notice_danger_fg" />
+            <TextView
+                android:id="@+id/receiptErrorText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/sp_10"
+                android:layout_weight="1"
+                android:text="@string/receipt_unavailable"
+                android:textAppearance="@style/TextAppearance.PT.Body"
+                android:textColor="@color/notice_danger_fg" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReceiptRetry"
+                style="@style/Widget.PT.Button.Text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/retry"
+                android:textColor="@color/notice_danger_fg" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/receiptBody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/sp_16"
+            android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReceiptRefresh"
+                style="@style/Widget.PT.Button.Outlined"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/refresh_receipt"
+                app:icon="@drawable/ic_refresh" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReceiptCopy"
+                style="@style/Widget.PT.Button.Text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/copy"
+                app:icon="@drawable/ic_copy" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReceiptImage"
+            style="@style/Widget.PT.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/sp_8"
+            android:text="@string/receipt_save_image"
+            app:icon="@drawable/ic_download" />
+    </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/sheetToast"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/sp_8" />
+</FrameLayout>

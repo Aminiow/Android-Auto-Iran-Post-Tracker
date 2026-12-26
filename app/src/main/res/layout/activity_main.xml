@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pt_bg">
+
+    <!-- center column: capped to a readable width on tablets by Ui.constrainWidth() -->
+    <LinearLayout
+        android:id="@+id/homeShell"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <include
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            layout="@layout/view_appbar" />
+
+        <!-- pinned header: search + filter chips stay visible while the list scrolls -->
+        <LinearLayout
+            android:id="@+id/stickyHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/sp_12"
+            android:paddingTop="@dimen/sp_8"
+            android:paddingEnd="@dimen/sp_12"
+            android:paddingBottom="@dimen/sp_2">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/searchLayout"
+                style="@style/Widget.PT.TextInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/search_hint"
+                app:endIconMode="clear_text"
+                app:startIconDrawable="@drawable/ic_search">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/searchField"
+                    style="@style/Widget.PT.EditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:imeOptions="actionSearch"
+                    android:inputType="text"
+                    android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <HorizontalScrollView
+                android:id="@+id/filterScroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_8"
+                android:clipToPadding="false"
+                android:scrollbars="none">
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/filterGroup"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="@dimen/sp_2"
+                    android:paddingBottom="@dimen/sp_4"
+                    app:singleLine="true"
+                    app:singleSelection="true" />
+            </HorizontalScrollView>
+        </LinearLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/homeScroll"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingBottom="104dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/homeColumn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/sp_12"
+                android:paddingTop="@dimen/sp_8"
+                android:paddingEnd="@dimen/sp_12">
+
+                <include
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                layout="@layout/view_offline" />
+
+                <include
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                layout="@layout/view_overview" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/progressPanel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/sp_10"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="@color/pt_surface"
+                    app:cardCornerRadius="@dimen/rd_card"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/pt_outline"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingStart="@dimen/sp_14"
+                        android:paddingTop="@dimen/sp_12"
+                        android:paddingEnd="@dimen/sp_14"
+                        android:paddingBottom="@dimen/sp_12">
+
+                        <TextView
+                            android:id="@+id/progressTitle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/progress_title"
+                            android:textAppearance="@style/TextAppearance.PT.Kicker" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/sp_8"
+                            android:baselineAligned="false"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <com.google.android.material.progressindicator.LinearProgressIndicator
+                                android:id="@+id/progressBar"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                app:indicatorColor="@color/gold"
+                                app:trackCornerRadius="4dp"
+                                app:trackThickness="6dp" />
+
+                            <TextView
+                                android:id="@+id/progressSummary"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/sp_8"
+                                android:textAppearance="@style/TextAppearance.PT.Label"
+                                android:textColor="@color/pt_text_muted" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/progressNow"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/sp_6"
+                        android:textAppearance="@style/TextAppearance.PT.Caption"
+                        android:textColor="@color/gold_deep"
+                        android:visibility="gone" />
+
+                    <LinearLayout
+                        android:id="@+id/progressList"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/sp_6"
+                        android:orientation="vertical" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/busy"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/sp_6"
+                    android:visibility="gone"
+                    app:indicatorColor="@color/gold"
+                    app:trackCornerRadius="4dp"
+                    app:trackThickness="3dp" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/parcelList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clipToPadding="false"
+                    android:nestedScrollingEnabled="false"
+                    android:overScrollMode="never" />
+
+                <include
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                layout="@layout/view_empty" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+
+    <!-- scroll-to-top, revealed once the list is scrolled down -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabTop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="@dimen/sp_16"
+        android:layout_marginBottom="96dp"
+        android:contentDescription="@string/scroll_top"
+        android:src="@drawable/ic_scroll_top"
+        android:visibility="gone"
+        app:backgroundTint="@color/navy_800"
+        app:tint="@color/gold" />
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/fabAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="@dimen/sp_16"
+        android:text="@string/add_parcel"
+        android:textColor="@color/navy_900"
+        app:backgroundTint="@color/gold"
+        app:icon="@drawable/ic_plus"
+        app:iconTint="@color/navy_900" />
+
+    <!-- designed success / failure toasts live here instead of android.widget.Toast -->
+    <LinearLayout
+        android:id="@+id/toastHost"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/sp_10" />
+</FrameLayout>

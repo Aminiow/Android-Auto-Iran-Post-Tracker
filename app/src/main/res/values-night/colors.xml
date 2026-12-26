@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Manual37 Iran Post Tracker — design tokens, DARK palette (same names as values/colors.xml). -->
+<resources>
+    <color name="navy_950">#FF000B18</color>
+    <color name="navy_900">#FF04101F</color>
+    <color name="navy_800">#FF0A1E38</color>
+    <color name="navy_700">#FF103055</color>
+    <color name="navy_600">#FF17457A</color>
+    <color name="navy_500">#FF2F7CC4</color>
+    <color name="navy_100">#FF22406B</color>
+
+    <color name="gold">#FFFFC94A</color>
+    <color name="gold_bright">#FFFFDA73</color>
+    <color name="gold_deep">#FFD99E00</color>
+    <color name="gold_soft">#FF3A2E10</color>
+    <color name="gold_ink">#FF161000</color>
+
+    <color name="pt_bg">#FF050E1E</color>
+    <color name="pt_surface">#FF0B1A30</color>
+    <color name="pt_surface_alt">#FF10233E</color>
+    <color name="pt_surface_sunken">#FF081527</color>
+    <color name="pt_outline">#FF26405F</color>
+    <color name="pt_outline_soft">#FF1B3150</color>
+
+    <color name="pt_text">#FFE9F1FC</color>
+    <color name="pt_text_muted">#FFA6B8D6</color>
+    <color name="pt_text_faint">#FF7C8FAD</color>
+    <color name="pt_on_brand">#FFF2F7FF</color>
+    <color name="pt_on_brand_muted">#FFB9CCEA</color>
+    <color name="pt_on_brand_faint">#FF8FA6CC</color>
+    <!-- brand foreground that must stay legible on soft surfaces in BOTH themes -->
+    <color name="brand_text">#FFBFD6F2</color>
+    <color name="on_gold_soft">#FFFFDA73</color>
+
+    <color name="st_active">#FF6FB4FF</color>
+    <color name="st_active_soft">#FF10294A</color>
+    <color name="st_delivered">#FF4AD3A4</color>
+    <color name="st_delivered_soft">#FF0E3328</color>
+    <color name="st_stopped">#FFFF8A80</color>
+    <color name="st_stopped_soft">#FF3A1E22</color>
+    <color name="st_expired">#FFFFC06B</color>
+    <color name="st_expired_soft">#FF3A2A12</color>
+    <color name="st_skipped">#FF9FB0CC</color>
+    <color name="st_skipped_soft">#FF1A2942</color>
+    <color name="st_invalid">#FFFF9A90</color>
+    <color name="st_invalid_soft">#FF3C1F23</color>
+
+    <color name="scrim">#A600060F</color>
+    <color name="toast_bg">@color/navy_700</color>
+    <color name="toast_bg_alpha">#F20A1E38</color>
+    <color name="toast_text">#FFF2F7FF</color>
+    <color name="toast_muted">#FFB9CCEA</color>
+    <color name="toast_outline">#33D7E6FF</color>
+    <color name="chip_unselected">#FF14283F</color>
+    <color name="icon_tint_brand">@color/gold</color>
+    <color name="launcher_background">#FF001428</color>
+    <color name="ripple_gold">#4DFFC107</color>
+    <color name="ripple_brand">#332F7CC4</color>
+    <color name="brand_control">#2EFFFFFF</color>
+    <color name="brand_control_strong">#4DFFFFFF</color>
+    <color name="gold_translucent">#40FFC94A</color>
+    <color name="brand_translucent">#262F7CC4</color>
+    <!-- scene + notice tokens -->
+    <color name="bar_a">#FF0A1E38</color>
+    <color name="bar_b">#FF103055</color>
+    <color name="bar_c">#FF04101F</color>
+    <color name="bar_glow">#2EFFC94A</color>
+    <color name="notice_danger_bg">#FF3C1F23</color>
+    <color name="notice_danger_stroke">#4DFF8A80</color>
+    <color name="notice_danger_fg">#FFFF9A90</color>
+    <color name="notice_info_bg">#FF10294A</color>
+    <color name="notice_info_stroke">#4D6FB4FF</color>
+    <color name="notice_info_fg">#FFBFDBFE</color>
+    <color name="notice_warn_bg">#FF3A2A12</color>
+    <color name="notice_warn_stroke">#4DFFC06B</color>
+    <color name="notice_warn_fg">#FFFFC06B</color>
+    <color name="notice_ok_bg">#FF0E3328</color>
+    <color name="notice_ok_stroke">#4D4AD3A4</color>
+    <color name="notice_ok_fg">#FF86EFAC</color>
+    <color name="on_bar_tile">#33D7E6FF</color>
+    <color name="on_bar_stroke">#4D9FC4F0</color>
+    <color name="key_tile">#2E2F7CC4</color>
+    <color name="key_stroke">#332F7CC4</color>
+</resources>

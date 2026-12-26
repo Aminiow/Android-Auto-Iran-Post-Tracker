@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/overviewCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@android:color/transparent"
+    app:cardCornerRadius="@dimen/rd_card"
+    app:cardElevation="2dp"
+    app:strokeWidth="0dp"
+>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_hero"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/sp_16"
+            android:paddingTop="@dimen/sp_16"
+            android:paddingEnd="@dimen/sp_16"
+            android:paddingBottom="@dimen/sp_14">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:baselineAligned="false"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/overviewKicker"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/overview_kicker"
+                        android:textAppearance="@style/TextAppearance.PT.Kicker" />
+                    <TextView
+                        android:id="@+id/parcelCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="0"
+                        android:textAppearance="@style/TextAppearance.PT.Metric"
+                        android:textColor="@color/pt_on_brand" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/overview_count_label"
+                        android:textAppearance="@style/TextAppearance.PT.Caption"
+                        android:textColor="@color/pt_on_brand_muted" />
+                </LinearLayout>
+
+                <FrameLayout
+                    android:layout_width="66dp"
+                    android:layout_height="66dp"
+                    android:background="@drawable/bg_pill_glass">
+                    <ImageView
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/steps_title"
+                        android:src="@drawable/ic_step_transit"
+                        app:tint="@color/gold" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/scheduleRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_12"
+                android:background="@drawable/bg_pill_glass"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/sp_10"
+                android:paddingTop="@dimen/sp_6"
+                android:paddingEnd="@dimen/sp_10"
+                android:paddingBottom="@dimen/sp_6">
+                <ImageView
+                    android:layout_width="15dp"
+                    android:layout_height="15dp"
+                    android:contentDescription="@string/overview_kicker"
+                    android:src="@drawable/ic_clock"
+                    app:tint="@color/gold_bright" />
+                <TextView
+                    android:id="@+id/scheduleText"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/sp_6"
+                    android:layout_weight="1"
+                    android:text="@string/overview_next_pending"
+                    android:textAppearance="@style/TextAppearance.PT.Caption"
+                    android:textColor="@color/pt_on_brand_muted"
+                    android:textSize="11sp" />
+                <TextView
+                    android:id="@+id/btnOpenLogs"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/rp_pill"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:padding="4dp"
+                    android:text="@string/open_logs"
+                    android:textAppearance="@style/TextAppearance.PT.Label"
+                    android:textColor="@color/gold_bright"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_12"
+                android:orientation="horizontal">
+                <com.google.android.material.button.MaterialButton
+        android:layout_height="wrap_content"
+                    android:id="@+id/btnTrackAll"
+                    style="@style/Widget.PT.Button.Gold"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/track_all"
+                    app:icon="@drawable/ic_radar" />
+                <com.google.android.material.button.MaterialButton
+        android:layout_height="wrap_content"
+                    android:id="@+id/btnAddHero"
+                    style="@style/Widget.PT.Button.Outlined"
+                    android:layout_width="0dp"
+                    android:layout_marginStart="@dimen/sp_8"
+                    android:layout_weight="1"
+                    android:text="@string/add_parcel"
+                    android:textColor="@color/pt_on_brand"
+                    app:backgroundTint="@color/on_bar_tile"
+                    app:icon="@drawable/ic_plus"
+                    app:iconTint="@color/gold"
+                    app:strokeColor="@color/on_bar_stroke" />
+            </LinearLayout>
+        </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

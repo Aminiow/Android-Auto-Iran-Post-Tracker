@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sender / receiver card on the receipt. Themed surface (light in day, deep navy in night) so the
+     pt_text value stays legible; unlike bg_captcha_frame it must NOT be a fixed white. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/pt_surface_alt" />
+    <corners android:radius="14dp" />
+    <stroke android:width="1.4dp" android:color="@color/pt_outline" />
+</shape>

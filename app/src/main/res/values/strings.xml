@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Iran Post Tracker</string>
+
+    <!-- ================= home ================= -->
+    <string name="brand_title">Iran Post Tracker</string>
+    <string name="brand_tagline">Parcels, always in sight</string>
+    <string name="overview_kicker">Tracking overview</string>
+    <string name="overview_count_label">parcels tracked</string>
+    <string name="overview_next_pending">Next hourly check is being scheduled…</string>
+    <string name="overview_next_in">Next check in %1$s · last run %2$s</string>
+    <string name="overview_next_in_only">Next check in %1$s · no hourly run yet</string>
+    <string name="overview_ago">ago</string>
+    <string name="add_parcel">Add parcel</string>
+    <string name="track_now">Track now</string>
+    <string name="track_all">Track all</string>
+    <string name="search_hint">Search by name or tracking number</string>
+    <string name="offline_title">No internet connection</string>
+    <string name="offline_body">Waiting for Wi-Fi or mobile data — parcels update automatically once you are back online.</string>
+    <string name="empty_title">No parcels yet</string>
+    <string name="empty_body">Add a tracking number and this screen fills up with live postal events.</string>
+    <string name="empty_filter_title">Nothing in this filter</string>
+    <string name="empty_filter_body">No parcel matches the selected filter. Try “All”, or add a new tracking number.</string>
+    <string name="empty_search_title">No matching parcels</string>
+    <string name="empty_search_body">Nothing matches “%1$s”. Check the name or the tracking number.</string>
+    <string name="filters_label">Filter</string>
+    <string name="filter_all">All</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_delivered">Delivered</string>
+    <string name="filter_stopped">Stopped</string>
+    <string name="filter_expired">Expired</string>
+    <string name="filter_skipped">Skipped</string>
+    <string name="filter_invalid">Invalid</string>
+    <string name="filter_accepted">Accepted</string>
+    <string name="filter_prepared">Prepared</string>
+    <string name="filter_dispatched">Dispatched</string>
+    <string name="filter_delivery">Delivery</string>
+
+    <!-- ================= cards ================= -->
+    <string name="card_default_label">Parcel %1$s</string>
+    <string name="card_waiting">Waiting for the first check</string>
+    <string name="card_courier">Courier: %1$s</string>
+    <string name="lbl_active">Active</string>
+    <string name="lbl_delivered">Delivered</string>
+    <string name="lbl_stopped">Stopped</string>
+    <string name="lbl_expired">Expired</string>
+    <string name="lbl_skipped">Skipped</string>
+    <string name="lbl_invalid">Invalid</string>
+    <string name="cd_track">Track this parcel</string>
+    <string name="cd_details">Parcel details</string>
+    <string name="cd_delete">Delete parcel</string>
+    <string name="cd_notifications">Notification history</string>
+    <string name="cd_lock">Lock now · hold for lock settings</string>
+    <string name="cd_appearance">Appearance · hold for all options</string>
+    <string name="cd_track_all">Track every parcel now</string>
+    <string name="cd_language">Language</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_close">Close</string>
+
+    <!-- ================= details sheet ================= -->
+    <string name="details_kicker">Parcel details</string>
+    <string name="details_title">Tracking timeline</string>
+    <string name="details_no_events">No events received yet.</string>
+    <string name="details_no_date">—</string>
+    <string name="steps_title">Parcel progress</string>
+    <string name="steps_current">Current</string>
+    <string name="step_accept">Accepted</string>
+    <string name="step_prepare">Prepared</string>
+    <string name="step_transit">Dispatched</string>
+    <string name="step_deliver">Delivery</string>
+    <string name="stage_details">Stage details: %1$s</string>
+    <string name="stage_date">Date: %1$s</string>
+    <string name="courier_label">Courier / delivery</string>
+    <string name="courier_unknown">Not provided by the postal page</string>
+    <string name="courier_card_title">Delivery courier</string>
+    <string name="mobile_label">Mobile for extra details</string>
+    <string name="mobile_hidden">Hidden by your choice</string>
+    <string name="copy_timeline">Copy timeline</string>
+    <string name="timeline_copied">Timeline copied</string>
+    <string name="code_copied">Tracking number copied</string>
+    <string name="delete_confirm_title">Delete this parcel?</string>
+    <string name="delete_confirm_body">Tracking history for %1$s is removed from this device. This cannot be undone.</string>
+
+    <!-- ================= add parcel ================= -->
+    <string name="add_dialog_title">Add a parcel</string>
+    <string name="add_dialog_body">Store a tracking number locally and receive postal updates automatically.</string>
+    <string name="field_code">Tracking number</string>
+    <string name="field_code_helper">13, 14 or 24 digits — numbers only.</string>
+    <string name="field_name">Parcel name (optional)</string>
+    <string name="field_name_helper">Used in the list and in notifications.</string>
+    <string name="field_mobile">Mobile number (optional)</string>
+    <string name="field_mobile_helper">11 digits starting with 09, no country code — needed for extra details.</string>
+    <string name="mobile_digits_count">%1$d digits</string>
+    <string name="switch_show_mobile">Show this number in the app</string>
+    <string name="err_code_empty">Enter the tracking number.</string>
+    <string name="err_code_invalid">The tracking number must be exactly 13, 14 or 24 digits.</string>
+    <string name="err_mobile_empty">Enter your mobile number.</string>
+    <string name="err_mobile_invalid">Mobile format is wrong — it must be 11 digits starting with 09.</string>
+    <string name="err_duplicate">That tracking number is already stored.</string>
+    <string name="toast_added">Parcel added — tracking started.</string>
+
+    <!-- ================= extra details / receipt ================= -->
+    <string name="see_more_details">See more details</string>
+    <string name="receipt_button">Get postal receipt</string>
+    <string name="receipt_kicker">Postal receipt</string>
+    <string name="receipt_accept">Accepted %1$s</string>
+    <string name="receipt_loading">Preparing the receipt…</string>
+    <string name="receipt_title">Parcel receipt</string>
+    <string name="receipt_missing_mobile">Add your mobile number to open the extra details.</string>
+    <string name="phone_gate_kicker">Acceptance details</string>
+    <string name="phone_gate_title">Enter your mobile number</string>
+    <string name="phone_gate_warn">A mobile number is required to open the extra details.</string>
+    <string name="phone_gate_parcel">Parcel number</string>
+    <string name="phone_gate_submit">Verify and open receipt</string>
+    <string name="phone_gate_verifying">Checking…</string>
+    <string name="phone_gate_saved">Number saved for this parcel.</string>
+    <string name="receipt_unavailable">No details were found for this parcel.</string>
+    <string name="receipt_network">Could not reach the postal service. Check your connection and try again.</string>
+    <string name="receipt_expired">Postal data for this parcel is no longer available.</string>
+    <string name="receipt_rejected">The postal service rejected this mobile number for the parcel.</string>
+    <string name="receipt_fields">Receipt details</string>
+    <string name="receipt_route">Route</string>
+    <string name="receipt_sender">Sender</string>
+    <string name="receipt_receiver">Receiver</string>
+    <string name="receipt_costs">Charges</string>
+    <string name="receipt_total">Total</string>
+    <string name="receipt_other">Other information</string>
+    <string name="receipt_empty">The postal service returned a receipt without readable fields.</string>
+    <string name="receipt_saved">Receipt stored on this device.</string>
+    <string name="view_receipt">Show stored receipt</string>
+    <string name="refresh_receipt">Refresh receipt</string>
+
+    <!-- ================= captcha ================= -->
+    <string name="captcha_title">Postal security check</string>
+    <string name="captcha_body">Type the digits shown in the image. Length is not restricted.</string>
+    <string name="captcha_expires">Expires in %1$d seconds</string>
+    <string name="captcha_field">Security code</string>
+    <string name="captcha_empty">Enter the security code.</string>
+    <string name="captcha_submit">Submit</string>
+    <string name="captcha_later">Later</string>
+    <string name="captcha_refresh">New image</string>
+    <string name="captcha_required_title">Security code needed</string>
+    <string name="captcha_required_body">Enter the postal security code to continue tracking.</string>
+    <string name="captcha_rejected">Could not verify the code. You can track this parcel again.</string>
+    <string name="captcha_updated">Tracking updated.</string>
+    <string name="captcha_expired_toast">The security code expired — the parcel was skipped.</string>
+
+    <!-- ================= appearance ================= -->
+    <string name="appearance_title">Theme &amp; language</string>
+    <string name="appearance_kicker">Appearance</string>
+    <string name="appearance_section_theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="appearance_section_language">Language</string>
+    <string name="lang_fa">Persian (فارسی)</string>
+    <string name="lang_en">English</string>
+    <string name="appearance_preview_title">Preview</string>
+    <string name="appearance_preview_body">Theme and language switch immediately, and you stay signed in.</string>
+    <string name="appearance_applied">Appearance updated.</string>
+    <string name="quick_appearance">Quick appearance</string>
+    <string name="all_appearance">All appearance options</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="delete">Delete</string>
+    <string name="copy">Copy</string>
+    <string name="clear">Clear</string>
+    <string name="retry">Retry</string>
+    <string name="ok">OK</string>
+    <string name="later">Later</string>
+    <string name="back">Back</string>
+
+    <!-- ================= app lock ================= -->
+    <string name="lock_kicker">Private tracker</string>
+    <string name="lock_headline_new">Create an app passcode</string>
+    <string name="lock_headline_unlock">Unlock to continue</string>
+    <string name="lock_sub_new">Choose a private code of at least 4 characters. It never leaves this device.</string>
+    <string name="lock_sub_unlock">Enter your passcode to open your parcels.</string>
+    <string name="lock_passcode_hint">Passcode</string>
+    <string name="lock_passcode_create">Create passcode</string>
+    <string name="lock_passcode_repeat">Repeat passcode</string>
+    <string name="lock_action_create">Set passcode</string>
+    <string name="lock_action_unlock">Unlock</string>
+    <string name="lock_forgot">Forgot passcode?</string>
+    <string name="lock_footnote">Parcels, receipts and tracking data stay on this device</string>
+    <string name="err_passcode_short">Use at least 4 characters.</string>
+    <string name="err_passcode_match">The two codes do not match.</string>
+    <string name="err_passcode_wrong">Incorrect passcode.</string>
+    <string name="lock_device_verify_title">Reset passcode</string>
+    <string name="lock_device_verify_body">Confirm your device lock (PIN, pattern, password or biometric) to choose a new app passcode.</string>
+    <string name="lock_verify_button">Verify device lock</string>
+    <string name="lock_use_file">Use a recovery file instead</string>
+    <string name="lock_device_unverified">Device verification was not completed.</string>
+    <string name="lock_keypad_hint">Tap the digits, or use the keyboard</string>
+    <string name="recovery_prompt_title">Save a recovery file</string>
+    <string name="recovery_prompt_body">Keep a recovery file somewhere private. It can reset the app passcode if you forget it — anyone holding it can unlock this app.</string>
+    <string name="recovery_save_file">Save file</string>
+    <string name="recovery_saved">Recovery file saved.</string>
+    <string name="recovery_invalid">The recovery file is invalid or belongs to another install.</string>
+    <string name="recovery_failed">Could not process the recovery file: %1$s</string>
+    <string name="recovery_choose_title">Recover the app passcode</string>
+    <string name="recovery_choose_body">Verify your phone screen lock, or choose the recovery file you saved with the passcode.</string>
+    <string name="recovery_choose_file">Choose recovery file</string>
+
+    <!-- ================= lock settings ================= -->
+    <string name="lock_settings_title">App lock settings</string>
+    <string name="lock_enable">Enable app lock</string>
+    <string name="lock_behavior">Automatic lock behaviour</string>
+    <string name="lock_mode_duration">After inactivity</string>
+    <string name="lock_mode_immediate">Immediately when the app leaves the screen</string>
+    <string name="lock_mode_never">Never auto-lock</string>
+    <string name="lock_hours">Hours</string>
+    <string name="lock_minutes">Minutes</string>
+    <string name="lock_seconds">Seconds</string>
+    <string name="lock_save">Save lock settings</string>
+    <string name="lock_saved">Lock settings saved.</string>
+    <string name="lock_min_one_second">Choose at least one second.</string>
+    <string name="lock_change_passcode">Change passcode</string>
+    <string name="lock_forgot_recovery">Forgot passcode / recovery</string>
+    <string name="lock_now">Lock now</string>
+    <string name="lock_off_warning">With the lock disabled, anyone holding your phone can read your parcels.</string>
+    <string name="passcode_change_title">Change passcode</string>
+    <string name="passcode_reset_title">Reset passcode</string>
+    <string name="passcode_change_body">Enter the current passcode, then choose a new one.</string>
+    <string name="passcode_reset_body">Your identity was verified. Choose a new passcode.</string>
+    <string name="passcode_current">Current passcode</string>
+    <string name="passcode_new">New passcode (at least 4 characters)</string>
+    <string name="passcode_confirm">Confirm new passcode</string>
+    <string name="passcode_save">Save new passcode</string>
+    <string name="passcode_updated">Passcode updated.</string>
+    <string name="err_current_passcode">The current passcode is incorrect.</string>
+
+    <!-- ================= notifications & logs ================= -->
+    <string name="notify_prompt_title">Enable notifications?</string>
+    <string name="notify_prompt_body">Allow parcel updates, security-code reminders and hourly tracking reports. You can turn them off any time from the bell page.</string>
+    <string name="notify_enable">Enable</string>
+    <string name="notify_disable">Not now</string>
+    <string name="notify_page_title">Notification history</string>
+    <string name="notify_page_kicker">Alerts</string>
+    <string name="notify_on_title">Notifications are available</string>
+    <string name="notify_off_title">Notifications are disabled</string>
+    <string name="notify_explainer">This reminder stays here so you can switch alerts back on whenever you want.</string>
+    <string name="notify_switch">Parcel and tracking notifications</string>
+    <string name="notify_open_settings">Open phone notification settings</string>
+    <string name="bg_title">Allow background activity</string>
+    <string name="bg_body">Battery optimisation and battery saver can stop tracking while the app is closed. Turn them off for this app so hourly checks keep running. This reminder stays here and reappears later if you switch it back on.</string>
+    <string name="bg_enable">Keep app running in background</string>
+    <string name="bg_prompt_title">Keep tracking running?</string>
+    <string name="bg_prompt_body">Allow this app to run in the background (disable battery optimisation and battery saver) so parcels keep updating hourly even when closed. You can change this later from the bell page.</string>
+    <string name="bg_settings_missing">Could not open the battery screen automatically. Please open your phone settings and allow background / auto-start for this app.</string>
+    <string name="notify_denied">Notifications remain off. You can enable them from the bell page.</string>
+    <string name="notify_empty">No notifications yet.</string>
+    <string name="notify_copy">Copy history</string>
+    <string name="notify_clear">Clear history</string>
+    <string name="notify_clear_confirm">Clear the notification history?</string>
+    <string name="notify_copied">History copied.</string>
+    <string name="logs_page_title">Tracking logs</string>
+    <string name="logs_page_kicker">Diagnostics</string>
+    <string name="logs_copy">Copy logs</string>
+    <string name="logs_clear">Clear logs</string>
+    <string name="logs_clear_confirm">Clear all tracking and notification logs?</string>
+    <string name="logs_copied">Logs copied.</string>
+    <string name="open_logs">Open tracking logs</string>
+
+    <!-- ================= tracking results ================= -->
+    <string name="track_summary">Finished · success %1$d · failed %2$d · skipped %3$d</string>
+    <string name="track_finished_none">Finished · no parcel could be checked</string>
+    <string name="track_one_done">Tracking updated.</string>
+    <string name="track_one_failed">Could not reach the postal service for this parcel.</string>
+    <string name="result_expired">This tracking number is expired — the data is no longer available.</string>
+    <string name="result_invalid">This tracking number is invalid or was not found.</string>
+    <string name="notif_captcha_title">Security code needed</string>
+    <string name="notif_captcha_body">Enter the postal CAPTCHA to continue tracking.</string>
+    <string name="notif_hourly_title">Hourly tracking finished</string>
+    <string name="notif_hourly_body">Success %1$d · Failed %2$d · Skipped %3$d</string>
+    <string name="channel_events">Parcel updates</string>
+    <string name="channel_captcha">Security code requests</string>
+    <string name="channel_hourly">Hourly tracking reports</string>
+    <string name="channel_events_desc">New postal events for stored parcels.</string>
+    <string name="channel_captcha_desc">Asks you to type a postal security code.</string>
+    <string name="channel_hourly_desc">Summary of every automatic hourly run.</string>
+
+    <!-- ================= status mapping ================= -->
+    <string name="status_registered">Package Registered</string>
+    <string name="status_entering">Entering</string>
+    <string name="status_preparing">Preparing</string>
+    <string name="status_dispatched">Dispatched</string>
+    <string name="status_transit">In Transit</string>
+    <string name="status_arrived">Arrived at Destination Facility</string>
+    <string name="status_out_for_delivery">Out for Delivery</string>
+    <string name="status_delivered">Delivered</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="lang_short">EN</string>
+    <string name="toast_error">Error</string>
+    <string name="toast_success">Success</string>
+    <string name="toast_warning">Heads up</string>
+    <string name="toast_info">Notice</string>
+    <string name="notif_badge_label">%1$d new</string>
+    <string name="step_not_reached">Not reached yet</string>
+    <string name="receipt_none_yet">No receipt stored yet</string>
+    <string name="details_hint_receipt">The postal service shows the acceptance receipt once the parcel is registered.</string>
+    <string name="lock_toggle_visibility">Show the code</string>
+<string name="badge_new">New</string>
+    <string name="change">Change</string>
+    <string name="track_running">Tracking started…</string>
+    <string name="receipt_updated">Postal receipt refreshed.</string>
+    <string name="mobile_updated">Mobile number saved for this parcel.</string>
+    <string name="details_no_mobile_note">The postal service asks for the parcel mobile before it shows the acceptance receipt.</string>
+    <string name="receipt_stored_at">Stored %1$s</string>
+    <string name="courier_card_body">Delivery courier for this parcel.</string>
+<string name="receipt_origin">Origin</string>
+<string name="receipt_destination">Destination</string>
+
+    <!-- ================= batch progress ================= -->
+    <string name="progress_title">Tracking progress</string>
+    <string name="progress_summary">%1$d of %2$d done</string>
+    <string name="progress_now">Now checking: %1$s</string>
+    <string name="ph_left">Waiting</string>
+    <string name="ph_processing">Checking…</string>
+    <string name="ph_done">Updated</string>
+    <string name="ph_failed">Failed</string>
+    <string name="ph_skipped">Skipped</string>
+    <string name="ph_expired">Expired</string>
+    <string name="ph_invalid">Invalid</string>
+    <string name="track_in_progress">A tracking run is already in progress.</string>
+    <string name="scroll_top">Back to top</string>
+
+    <!-- ================= more / about / help ================= -->
+    <string name="menu_kicker">App</string>
+    <string name="menu_title">More</string>
+    <string name="about_kicker">About</string>
+    <string name="about_title">About this app</string>
+    <string name="about_body">Iran Post Tracker %1$s keeps your postal shipments in one place. Add a tracking number and the app fetches events from the official postal service, shows a delivery timeline, and can alert you when a parcel moves.</string>
+    <string name="about_privacy">Your privacy: all parcels, receipts and history are stored only on this device. Nothing is uploaded to any third-party server; the app talks only to the official postal tracking service to read your shipment status.</string>
+    <string name="about_source">Data source: tracking.post.ir. Automatic checks run about once an hour while the app is installed, and you can track on demand at any time.</string>
+    <string name="about_copyright">Iran Post Tracker is an unofficial personal tool and is not affiliated with the postal company.</string>
+    <string name="help_kicker">Help</string>
+    <string name="help_title">How to use</string>
+    <string name="help_body">Add a parcel\nTap “Add parcel”, enter the 13, 14 or 24 digit tracking number, and optionally a name and your mobile number. Tracking starts immediately.\n\nTracking\nUse “Track all” to refresh every parcel, or “Track now” on a single card. The postal service sometimes shows a security code (CAPTCHA); type it when prompted. A run is shown in the progress panel, and you cannot start a second one until it finishes.\n\nHourly checks\nWhen notifications are enabled, the app re-checks your parcels about every hour and posts a summary.\n\nStatuses\nEach card shows the current postal stage (registered, preparing, in transit, out for delivery, delivered) with colour-coded states. Expired and invalid numbers are labelled as such.\n\nExtra details\nFor registered parcels you can enter your mobile number to open the postal receipt.\n\nAppearance\nSwitch light or dark theme and English or Persian from the contrast button.\n\nBackup\nUse More, then Backup, to save a dated file, and Restore to bring it back by replacing or merging.</string>
+
+    <!-- ================= backup / restore ================= -->
+    <string name="backup_export">Backup (export)</string>
+    <string name="backup_import">Restore (import)</string>
+    <string name="backup_done">Backup saved on this device.</string>
+    <string name="backup_failed">Backup failed: %1$s</string>
+    <string name="backup_invalid">That file is not a valid backup.</string>
+    <string name="backup_empty">nothing to export</string>
+    <string name="backup_no_picker">No file picker is available on this device.</string>
+    <string name="backup_import_question">Replace your current data with this backup, or merge it in?</string>
+    <string name="backup_replace">Replace</string>
+    <string name="backup_merge">Merge</string>
+    <string name="backup_restored">Restored %1$d parcels · %2$d log entries · %3$d settings</string>
+
+    <!-- ================= log levels ================= -->
+    <string name="lvl_all">All</string>
+    <string name="lvl_verbose">Verbose</string>
+    <string name="lvl_debug">Debug</string>
+    <string name="lvl_info">Info</string>
+    <string name="lvl_warning">Warning</string>
+    <string name="lvl_critical">Critical</string>
+    <string name="lvl_none">None</string>
+    <string name="log_level_none">No entries at this level.</string>
+
+    <!-- v16: image export, sorting, auto-name, terminal skip -->
+    <string name="receipt_save_image">Save receipt as image</string>
+    <string name="timeline_save_image">Save all steps as image</string>
+    <string name="image_saved">Saved to Downloads: %1$s</string>
+    <string name="image_failed">Could not save the image</string>
+    <string name="track_terminal_skip">This parcel is finished and is not re-tracked</string>
+    <string name="auto_name">Parcel #%1$d · %2$s · %3$s</string>
+    <string name="sort_title">Sort parcels</string>
+    <string name="sort_code">Code</string>
+    <string name="sort_added">Date added</string>
+    <string name="sort_registered">Registered</string>
+    <string name="sort_delivered">Delivered</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_az">A→Z</string>
+    <string name="sort_za">Z→A</string>
+    <string name="sort_newest">Newest</string>
+    <string name="sort_oldest">Oldest</string>
+    <string name="sort_applied">Sorted by %1$s</string>
+    <string name="schedule_paused">Hourly checks paused — no active parcels</string>
+</resources>

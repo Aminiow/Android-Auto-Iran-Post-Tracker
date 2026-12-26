@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lockRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_lock_scene">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/lockColumn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/sp_24"
+            android:paddingTop="@dimen/sp_32"
+            android:paddingEnd="@dimen/sp_24"
+            android:paddingBottom="@dimen/sp_24">
+
+            <FrameLayout
+                android:layout_width="92dp"
+                android:layout_height="92dp"
+                android:background="@drawable/bg_pill_glass">
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/app_name"
+                    android:src="@drawable/ic_logo_mark"
+                    app:tint="@color/gold" />
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_16"
+                android:text="@string/lock_kicker"
+                android:textAppearance="@style/TextAppearance.PT.Kicker" />
+
+            <TextView
+                android:id="@+id/lockTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_6"
+                android:gravity="center"
+                android:text="@string/lock_headline_unlock"
+                android:textAppearance="@style/TextAppearance.PT.Display"
+                android:textColor="@color/pt_on_brand" />
+
+            <TextView
+                android:id="@+id/lockSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_6"
+                android:gravity="center"
+                android:maxWidth="380dp"
+                android:text="@string/lock_sub_unlock"
+                android:textAppearance="@style/TextAppearance.PT.Caption"
+                android:textColor="@color/pt_on_brand_muted" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/passLayout"
+                style="@style/Widget.PT.TextInput.Glass"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_24"
+                android:hint="@string/lock_passcode_hint"
+                app:endIconMode="password_toggle"
+                app:materialThemeOverlay="@style/ThemeOverlay.PT.Glass"
+                app:startIconDrawable="@drawable/ic_key">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/passField"
+                    style="@style/Widget.PT.EditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:imeOptions="actionDone"
+                    android:inputType="textPassword"
+                    android:maxLength="32"
+                    android:maxLines="1"
+                    android:textColor="@color/pt_on_brand" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:id="@+id/lockHint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_6"
+                android:gravity="center"
+                android:text="@string/lock_toggle_visibility"
+                android:textAppearance="@style/TextAppearance.PT.Caption"
+                android:textColor="@color/pt_on_brand_faint"
+                android:visibility="gone" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLockAction"
+                style="@style/Widget.PT.Button.Gold"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_14"
+                android:text="@string/lock_action_unlock"
+                app:icon="@drawable/ic_lock_open" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_10"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/btnForgot"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:background="@drawable/rp_pill"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:paddingStart="@dimen/sp_14"
+                    android:paddingEnd="@dimen/sp_14"
+                    android:text="@string/lock_forgot"
+                    android:textAppearance="@style/TextAppearance.PT.Label"
+                    android:textColor="@color/gold_bright" />
+                <TextView
+                    android:id="@+id/btnLockAppearance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:background="@drawable/rp_pill"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:paddingStart="@dimen/sp_8"
+                    android:paddingEnd="@dimen/sp_8"
+                    android:text="@string/appearance_title"
+                    android:textAppearance="@style/TextAppearance.PT.Label"
+                    android:textColor="@color/pt_on_brand_muted" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_20"
+                android:gravity="center"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:contentDescription="@string/lock_footnote"
+                    android:src="@drawable/ic_shield_key"
+                    app:tint="@color/pt_on_brand_faint" />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/sp_6"
+                    android:layout_weight="1"
+                    android:text="@string/lock_footnote"
+                    android:textAppearance="@style/TextAppearance.PT.Caption"
+                    android:textColor="@color/pt_on_brand_faint"
+                    android:textSize="10sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

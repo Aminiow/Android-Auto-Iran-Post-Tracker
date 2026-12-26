@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Manual37 Iran Post Tracker — design tokens, LIGHT palette.
+  Palette origin: the post.ir "track-premium" stylesheet (navy 950/900/800/700 + gold).
+  Every semantic colour below has a matching entry in values-night/colors.xml.
+-->
+<resources>
+    <!-- brand scale -->
+    <color name="navy_950">#FF001428</color>
+    <color name="navy_900">#FF002045</color>
+    <color name="navy_800">#FF003366</color>
+    <color name="navy_700">#FF0A4A8A</color>
+    <color name="navy_600">#FF1660A8</color>
+    <color name="navy_500">#FF2F7CC4</color>
+    <color name="navy_100">#FFDCE8F8</color>
+
+    <color name="gold">#FFFFC107</color>
+    <color name="gold_bright">#FFFFD75E</color>
+    <color name="gold_deep">#FFE8A800</color>
+    <color name="gold_soft">#FFFFF3D1</color>
+    <color name="gold_ink">#FF2A1F00</color>
+
+    <!-- semantic surfaces -->
+    <color name="pt_bg">#FFEDF2FA</color>
+    <color name="pt_surface">#FFFFFFFF</color>
+    <color name="pt_surface_alt">#FFF5F8FD</color>
+    <color name="pt_surface_sunken">#FFE4EBF7</color>
+    <color name="pt_outline">#FFD2DDEC</color>
+    <color name="pt_outline_soft">#FFE6EDF7</color>
+
+    <!-- semantic text -->
+    <color name="pt_text">#FF0F1A33</color>
+    <color name="pt_text_muted">#FF56678A</color>
+    <color name="pt_text_faint">#FF8A97B0</color>
+    <color name="pt_on_brand">#FFFFFFFF</color>
+    <color name="pt_on_brand_muted">#FFCBDDF2</color>
+    <color name="pt_on_brand_faint">#FFA8BFE4</color>
+    <!-- brand foreground that must stay legible on soft surfaces in BOTH themes -->
+    <color name="brand_text">#FF003366</color>
+    <color name="on_gold_soft">#FF2A1F00</color>
+
+    <!-- status -->
+    <color name="st_active">#FF1E6FD9</color>
+    <color name="st_active_soft">#FFE7F0FB</color>
+    <color name="st_delivered">#FF0F9D6B</color>
+    <color name="st_delivered_soft">#FFDFF7ED</color>
+    <color name="st_stopped">#FFD24A45</color>
+    <color name="st_stopped_soft">#FFFBE9E7</color>
+    <color name="st_expired">#FFC77700</color>
+    <color name="st_expired_soft">#FFFFF4E0</color>
+    <color name="st_skipped">#FF6B7A99</color>
+    <color name="st_skipped_soft">#FFEDF1F7</color>
+    <color name="st_invalid">#FFB3261E</color>
+    <color name="st_invalid_soft">#FFFCE8E6</color>
+
+    <!-- utility -->
+    <color name="scrim">#73041226</color>
+    <color name="toast_bg">@color/navy_950</color>
+    <color name="toast_bg_alpha">#E6071536</color>
+    <color name="toast_text">#FFF2F7FF</color>
+    <color name="toast_muted">#FFB9CCEA</color>
+    <color name="toast_outline">#24FFFFFF</color>
+    <color name="chip_unselected">#FFE4EBF7</color>
+    <color name="icon_tint_brand">@color/navy_800</color>
+    <color name="launcher_background">#FF002045</color>
+    <color name="ripple_gold">#4DFFC107</color>
+    <color name="ripple_brand">#1F0A4A8A</color>
+    <color name="brand_control">#26FFFFFF</color>
+    <color name="brand_control_strong">#40FFFFFF</color>
+    <color name="gold_translucent">#33FFC107</color>
+    <color name="brand_translucent">#1A0A4A8A</color>
+    <!-- scene + notice tokens -->
+    <color name="bar_a">#FF083878</color>
+    <color name="bar_b">#FF0A4A8A</color>
+    <color name="bar_c">#FF002045</color>
+    <color name="bar_glow">#3DFFC107</color>
+    <color name="notice_danger_bg">#FFFBE9E7</color>
+    <color name="notice_danger_stroke">#66D24A45</color>
+    <color name="notice_danger_fg">#FFB3261E</color>
+    <color name="notice_info_bg">#FFE7F0FB</color>
+    <color name="notice_info_stroke">#661E6FD9</color>
+    <color name="notice_info_fg">#FF0D4F8C</color>
+    <color name="notice_warn_bg">#FFFFF4E0</color>
+    <color name="notice_warn_stroke">#66C77700</color>
+    <color name="notice_warn_fg">#FF8A5A00</color>
+    <color name="notice_ok_bg">#FFDFF7ED</color>
+    <color name="notice_ok_stroke">#660F9D6B</color>
+    <color name="notice_ok_fg">#FF0B6B4C</color>
+    <color name="on_bar_tile">#33FFFFFF</color>
+    <color name="on_bar_stroke">#59FFFFFF</color>
+    <color name="key_tile">#1F0A4A8A</color>
+    <color name="key_stroke">#290A4A8A</color>
+</resources>

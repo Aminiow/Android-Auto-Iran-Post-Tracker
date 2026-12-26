@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================ shapes ============================ -->
+    <style name="Shape.PT.Small" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="Shape.PT.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="Shape.PT.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">22dp</item>
+    </style>
+    <style name="Shape.PT.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">26dp</item>
+    </style>
+    <style name="Shape.PT.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+    <style name="Shape.PT.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- ============================ type ============================ -->
+    <style name="TextAppearance.PT.Display" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textSize">@dimen/ts_display</item>
+        <item name="android:fontFamily">@font/vazirmatn_bold</item>
+        <item name="android:textColor">@color/pt_text</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="TextAppearance.PT.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">@dimen/ts_title</item>
+        <item name="android:fontFamily">@font/vazirmatn_bold</item>
+        <item name="android:textColor">@color/pt_text</item>
+        <item name="android:letterSpacing">-0.012</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="TextAppearance.PT.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/ts_subtitle</item>
+        <item name="android:fontFamily">@font/vazirmatn_medium</item>
+        <item name="android:textColor">@color/pt_text</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="TextAppearance.PT.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/ts_body</item>
+        <item name="android:fontFamily">@font/vazirmatn_regular</item>
+        <item name="android:textColor">@color/pt_text</item>
+        <item name="android:lineSpacingExtra">3sp</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="TextAppearance.PT.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">@dimen/ts_label</item>
+        <item name="android:fontFamily">@font/vazirmatn_bold</item>
+        <item name="android:textColor">@color/pt_text</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="TextAppearance.PT.Caption" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">@dimen/ts_caption</item>
+        <item name="android:fontFamily">@font/vazirmatn_regular</item>
+        <item name="android:textColor">@color/pt_text_muted</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="TextAppearance.PT.Kicker" parent="TextAppearance.PT.Caption">
+        <item name="android:textSize">@dimen/ts_micro</item>
+        <item name="android:fontFamily">@font/vazirmatn_bold</item>
+        <item name="android:letterSpacing">0.14</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/gold</item>
+    </style>
+    <style name="TextAppearance.PT.Code" parent="TextAppearance.PT.Body">
+        <item name="android:textSize">@dimen/ts_code</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/pt_text_muted</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:textDirection">ltr</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="TextAppearance.PT.Metric" parent="TextAppearance.PT.Display">
+        <item name="android:textSize">34sp</item>
+        <item name="android:fontFamily">@font/vazirmatn_bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <!-- ============================ buttons ============================ -->
+    <style name="Widget.PT.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/h_button</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.PT.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">8dp</item>
+        <item name="cornerRadius">@dimen/rd_card</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="elevation">1dp</item>
+    </style>
+    <style name="Widget.PT.Button.Gold" parent="Widget.PT.Button">
+        <item name="backgroundTint">@color/gold</item>
+        <item name="android:textColor">@color/navy_900</item>
+        <item name="iconTint">@color/navy_900</item>
+        <item name="rippleColor">@color/ripple_gold</item>
+        <item name="android:stateListAnimator">@anim/pt_press_lift</item>
+    </style>
+    <style name="Widget.PT.Button.Brand" parent="Widget.PT.Button">
+        <item name="backgroundTint">@color/navy_800</item>
+        <item name="android:textColor">@color/pt_on_brand</item>
+        <item name="iconTint">@color/gold_bright</item>
+        <item name="rippleColor">@color/ripple_brand</item>
+    </style>
+    <style name="Widget.PT.Button.Tonal" parent="Widget.PT.Button">
+        <item name="backgroundTint">@color/pt_surface_sunken</item>
+        <item name="android:textColor">@color/pt_text</item>
+        <item name="iconTint">@color/brand_text</item>
+        <item name="elevation">0dp</item>
+    </style>
+    <style name="Widget.PT.Button.Outlined" parent="Widget.PT.Button">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="strokeWidth">1.4dp</item>
+        <item name="strokeColor">@color/pt_outline</item>
+        <item name="android:textColor">@color/brand_text</item>
+        <item name="iconTint">@color/brand_text</item>
+        <item name="elevation">0dp</item>
+    </style>
+    <style name="Widget.PT.Button.Text" parent="Widget.PT.Button">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="android:textColor">@color/brand_text</item>
+        <item name="iconTint">@color/brand_text</item>
+        <item name="elevation">0dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+    </style>
+    <style name="Widget.PT.Button.Danger" parent="Widget.PT.Button.Text">
+        <item name="android:textColor">@color/st_stopped</item>
+        <item name="iconTint">@color/st_stopped</item>
+    </style>
+    <style name="Widget.PT.Button.Icon" parent="Widget.PT.Button">
+        <item name="android:minWidth">@dimen/h_icon_btn</item>
+        <item name="android:layout_width">@dimen/h_icon_btn</item>
+        <item name="android:layout_height">@dimen/h_icon_btn</item>
+        <item name="android:minHeight">@dimen/h_icon_btn</item>
+        <item name="android:paddingStart">0dp</item>
+        <item name="android:paddingEnd">0dp</item>
+        <item name="iconPadding">0dp</item>
+        <item name="iconSize">21dp</item>
+        <item name="iconGravity">textTop</item>
+        <item name="cornerRadius">@dimen/rd_field</item>
+        <item name="backgroundTint">@color/brand_control</item>
+        <item name="android:textColor">@color/pt_on_brand</item>
+        <item name="iconTint">@color/pt_on_brand</item>
+        <item name="rippleColor">@color/ripple_gold</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- ============================ surfaces ============================ -->
+    <style name="Widget.PT.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/pt_surface</item>
+        <item name="cardCornerRadius">@dimen/rd_card</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/pt_outline_soft</item>
+        <item name="shapeAppearance">@style/Shape.PT.Large</item>
+        <item name="rippleColor">@color/ripple_brand</item>
+    </style>
+    <style name="Widget.PT.Card.Tonal" parent="Widget.PT.Card">
+        <item name="cardBackgroundColor">@color/pt_surface_alt</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+    <style name="Widget.PT.Section" parent="Widget.PT.Card">
+        <item name="android:layout_marginTop">@dimen/sp_10</item>
+        <item name="cardBackgroundColor">@color/pt_surface_alt</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cardCornerRadius">@dimen/rd_field</item>
+    </style>
+
+    <!-- ============================ inputs ============================ -->
+    <style name="Widget.PT.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/rd_field</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/rd_field</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/rd_field</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/rd_field</item>
+        <item name="boxStrokeWidth">1.4dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxStrokeColor">@color/input_stroke</item>
+        <item name="hintTextColor">@color/brand_text</item>
+        <item name="android:textColorHint">@color/pt_text_faint</item>
+        <item name="hintTextAppearance">@style/TextAppearance.PT.Caption</item>
+        <item name="errorTextAppearance">@style/TextAppearance.PT.Error</item>
+        <item name="helperTextTextAppearance">@style/TextAppearance.PT.Caption</item>
+        <item name="startIconTint">@color/input_icon</item>
+        <item name="startIconDrawable">@null</item>
+        <item name="materialThemeOverlay">@style/ThemeOverlay.PT.TextInput</item>
+    </style>
+    <style name="ThemeOverlay.PT.TextInput" parent="">
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.PT.Body</item>
+    </style>
+    <style name="TextAppearance.PT.Error" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/st_stopped</item>
+        <item name="android:fontFamily">@font/vazirmatn_medium</item>
+        <item name="android:textSize">@dimen/ts_caption</item>
+    </style>
+    <!-- No padding overrides here: TextInputLayout computes the start/end insets for the leading
+         icon, the clear button and the floating label. Overriding them made the hint collide with
+         the icon. -->
+    <style name="Widget.PT.EditText" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:textAppearance">@style/TextAppearance.PT.Body</item>
+        <item name="android:textColor">@color/pt_text</item>
+    </style>
+
+    <!-- ============================ misc widgets ============================ -->
+    <style name="Widget.PT.Chip.Filter" parent="Widget.Material3.Chip.Filter">
+        <item name="checkedIconVisible">false</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/pt_outline_soft</item>
+        <item name="chipBackgroundColor">@color/chip_fill</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="chipCornerRadius">999dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.PT.Label</item>
+        <item name="ensureMinTouchTargetSize">false</item>
+        <item name="closeIconVisible">false</item>
+    </style>
+    <style name="Widget.PT.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="android:textColor">@color/pt_text</item>
+        <item name="android:textAppearance">@style/TextAppearance.PT.Subtitle</item>
+        <item name="thumbTint">@color/switch_thumb</item>
+        <item name="trackTint">@color/switch_track</item>
+        <item name="trackDecorationTint">@android:color/transparent</item>
+    </style>
+
+    <!-- section header used inside cards and sheets -->
+    <style name="Widget.PT.Kicker" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.PT.Kicker</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <style name="Widget.PT.TextInput.Glass" parent="Widget.PT.TextInput">
+        <item name="boxBackgroundColor">@color/on_bar_tile</item>
+        <item name="boxStrokeColor">@color/on_bar_stroke</item>
+        <item name="hintTextColor">@color/gold_bright</item>
+        <item name="android:textColorHint">@color/pt_on_brand_faint</item>
+        <item name="startIconTint">@color/gold_bright</item>
+        <item name="endIconTint">@color/pt_on_brand_muted</item>
+    </style>
+    <style name="ThemeOverlay.PT.Glass" parent="">
+        <item name="colorOnSurface">@color/pt_on_brand</item>
+        <item name="colorOnSurfaceVariant">@color/pt_on_brand_muted</item>
+        <item name="colorError">#FFFFC1C1</item>
+        <item name="colorControlNormal">@color/pt_on_brand_muted</item>
+    </style>
+    <style name="Widget.PT.Button.Glass" parent="Widget.PT.Button.Outlined">
+        <item name="backgroundTint">@color/on_bar_tile</item>
+        <item name="strokeColor">@color/on_bar_stroke</item>
+        <item name="android:textColor">@color/pt_on_brand</item>
+        <item name="iconTint">@color/gold_bright</item>
+        <item name="rippleColor">@color/ripple_gold</item>
+    </style>
+
+    <style name="Widget.PT.Button.Toggle" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.PT.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/toggle_text</item>
+        <item name="iconTint">@color/toggle_text</item>
+        <item name="iconGravity">textStart</item>
+        <item name="backgroundTint">@color/toggle_fill</item>
+        <item name="strokeColor">@color/pt_outline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">@dimen/rd_field</item>
+        <item name="rippleColor">@color/ripple_brand</item>
+    </style>
+    <style name="Widget.PT.TextInput.Inline" parent="Widget.PT.TextInput">
+        <item name="boxCollapsedPaddingTop">2dp</item>
+    </style>
+</resources>

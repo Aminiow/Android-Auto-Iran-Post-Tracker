@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/fieldRow"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false"
+    android:orientation="horizontal"
+    android:paddingTop="7dp"
+    android:paddingBottom="7dp">
+    <TextView
+        android:id="@+id/fieldLabel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textAppearance="@style/TextAppearance.PT.Caption"
+        android:textColor="@color/pt_text_muted" />
+    <TextView
+        android:id="@+id/fieldValue"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sp_10"
+        android:layout_weight="1.1"
+        android:gravity="end"
+        android:textAppearance="@style/TextAppearance.PT.Body"
+        android:textColor="@color/pt_text"
+        android:textStyle="bold" />
+</LinearLayout>

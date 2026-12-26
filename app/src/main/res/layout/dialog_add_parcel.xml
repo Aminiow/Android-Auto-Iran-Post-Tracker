@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/dialogRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/sp_20"
+    android:paddingTop="@dimen/sp_18"
+    android:paddingEnd="@dimen/sp_20"
+    android:paddingBottom="@dimen/sp_18">
+    <ImageView
+        android:id="@+id/btnDismiss"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_gravity="top|end"
+        android:background="@drawable/rp_oval"
+        android:clickable="true"
+        android:contentDescription="@string/cd_close"
+        android:padding="7dp"
+        android:src="@drawable/ic_close"
+        app:tint="@color/pt_on_brand_muted" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <FrameLayout
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_tile_gold">
+            <ImageView
+                android:layout_width="23dp"
+                android:layout_height="23dp"
+                android:layout_gravity="center"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_plus"
+                app:tint="@color/gold_deep" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/sp_12"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/add_dialog_title"
+                android:textAppearance="@style/TextAppearance.PT.Kicker"
+                android:textColor="@color/gold_deep" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/add_dialog_title"
+                android:textAppearance="@style/TextAppearance.PT.Title"
+                android:textColor="@color/pt_text" />
+        </LinearLayout>
+
+    </LinearLayout>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_6"
+        android:text="@string/add_dialog_body"
+        android:textAppearance="@style/TextAppearance.PT.Caption"
+        android:textColor="@color/pt_text_muted" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_14"
+        android:text="@string/field_code"
+        android:textAppearance="@style/TextAppearance.PT.Label"
+        android:textColor="@color/pt_text_muted" />
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/codeLayout"
+        style="@style/Widget.PT.TextInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_4"
+        android:hint="@string/field_code"
+        app:counterEnabled="true"
+        app:counterMaxLength="24"
+        app:helperText="@string/field_code_helper"
+        app:helperTextEnabled="true"
+        app:startIconDrawable="@drawable/ic_receipt">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/codeField"
+            style="@style/Widget.PT.EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:maxLength="24"
+            android:maxLines="1"
+            android:textDirection="ltr" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_6"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <TextView
+            android:id="@+id/codeCount"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textAppearance="@style/TextAppearance.PT.Caption"
+            android:textColor="@color/pt_text_faint" />
+        <LinearLayout
+            android:id="@+id/hintChips"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/chip13"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_pill_brand_soft"
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingStart="@dimen/sp_8"
+                android:paddingTop="3dp"
+                android:paddingEnd="@dimen/sp_8"
+                android:paddingBottom="3dp"
+                android:text="13"
+                android:textAppearance="@style/TextAppearance.PT.Label"
+                android:textColor="@color/brand_text"
+                android:textSize="10sp" />
+            <TextView
+                android:id="@+id/chip14"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/sp_4"
+                android:background="@drawable/bg_pill_brand_soft"
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingStart="@dimen/sp_8"
+                android:paddingTop="3dp"
+                android:paddingEnd="@dimen/sp_8"
+                android:paddingBottom="3dp"
+                android:text="14"
+                android:textAppearance="@style/TextAppearance.PT.Label"
+                android:textColor="@color/brand_text"
+                android:textSize="10sp" />
+            <TextView
+                android:id="@+id/chip24"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/sp_4"
+                android:background="@drawable/bg_pill_brand_soft"
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingStart="@dimen/sp_8"
+                android:paddingTop="3dp"
+                android:paddingEnd="@dimen/sp_8"
+                android:paddingBottom="3dp"
+                android:text="24"
+                android:textAppearance="@style/TextAppearance.PT.Label"
+                android:textColor="@color/brand_text"
+                android:textSize="10sp" />
+        </LinearLayout>
+    </LinearLayout>    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/nameLayout"
+        style="@style/Widget.PT.TextInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_10"
+        android:hint="@string/field_name"
+        app:helperText="@string/field_name_helper"
+        app:helperTextEnabled="true"
+        app:startIconDrawable="@drawable/ic_tag">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/nameField"
+            style="@style/Widget.PT.EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapSentences"
+            android:maxLength="40"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/mobileLayout"
+        style="@style/Widget.PT.TextInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_10"
+        android:hint="@string/field_mobile"
+        app:counterEnabled="true"
+        app:counterMaxLength="11"
+        app:helperText="@string/field_mobile_helper"
+        app:helperTextEnabled="true"
+        app:startIconDrawable="@drawable/ic_phone">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/mobileField"
+            style="@style/Widget.PT.EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="phone"
+            android:maxLength="15"
+            android:maxLines="1"
+            android:textDirection="ltr" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/showMobile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_6"
+        android:checked="true"
+        android:text="@string/switch_show_mobile" />        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/sp_18"
+            android:gravity="end"
+            android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNegative"
+            style="@style/Widget.PT.Button.Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cancel" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPrimary"
+                style="@style/Widget.PT.Button.Gold"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/add_parcel" />
+        </LinearLayout>
+</LinearLayout>
