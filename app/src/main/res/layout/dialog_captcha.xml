@@ -9,17 +9,6 @@
     android:paddingTop="@dimen/sp_18"
     android:paddingEnd="@dimen/sp_20"
     android:paddingBottom="@dimen/sp_18">
-    <ImageView
-        android:id="@+id/btnDismiss"
-        android:layout_width="34dp"
-        android:layout_height="34dp"
-        android:layout_gravity="top|end"
-        android:background="@drawable/rp_oval"
-        android:clickable="true"
-        android:contentDescription="@string/cd_close"
-        android:padding="7dp"
-        android:src="@drawable/ic_close"
-        app:tint="@color/pt_on_brand_muted" />
 
     <LinearLayout
         android:layout_width="match_parent"

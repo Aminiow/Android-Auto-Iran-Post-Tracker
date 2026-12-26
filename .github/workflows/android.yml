@@ -1,22 +1,70 @@
 name: Android CI
+
 on:
   push:
     branches: [ main ]
+    tags: [ 'v*' ]
   pull_request:
     branches: [ main ]
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
-      - run: chmod +x ./gradlew
-      - run: ./gradlew assembleDebug test --no-daemon --stacktrace
-      - uses: actions/upload-artifact@v4
+
+      # Fix for the previous failure: setup-android@v3 used to install the
+      # DEPRECATED `tools` package ("Failed to find package 'tools'").
+      # We now install only the packages this project actually needs.
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
         with:
-          name: app-debug
-          path: app/build/outputs/apk/debug/app-debug.apk
+          accept-android-sdk-licenses: true
+          packages: 'platform-tools platforms;android-36 build-tools;36.0.0'
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x ./gradlew
+
+      - name: Unit tests
+        run: ./gradlew test --no-daemon --stacktrace
+
+      # If the signing secrets are configured, sign the release; otherwise build unsigned.
+      - name: Prepare signing (optional)
+        env:
+          KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > release.keystore
+            printf 'storeFile=release.keystore\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' \
+              "$KEYSTORE_PASSWORD" "$KEY_ALIAS" "$KEYSTORE_PASSWORD" > keystore.properties
+            echo "Signing configured."
+          else
+            echo "No signing secret present -> building unsigned release APKs."
+          fi
+
+      - name: Build release APK matrix (arm64-v8a / armeabi-v7a / x86 / x86_64 + universal, legacy & modern)
+        run: ./gradlew assembleRelease --no-daemon --stacktrace
+
+      - name: Checksums
+        run: |
+          ( cd app/build/outputs/apk && find . -name '*.apk' | sort | while read f; do
+              sha256sum "$f"; md5sum "$f";
+            done ) > CHECKSUMS.txt
+          cat CHECKSUMS.txt
+
+      - name: Upload release APK artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: iranposttracker-release-apks
+          path: |
+            app/build/outputs/apk/*/release/*.apk
+            CHECKSUMS.txt
+          if-no-files-found: error
