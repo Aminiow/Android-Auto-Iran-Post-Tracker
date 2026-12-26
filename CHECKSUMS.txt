@@ -1,0 +1,6 @@
+Android Auto Iran Post Tracker — v18.0.0
+Manual37-IranPostTracker-Android-v18-debug.apk
+versionName 18.0.0  versionCode 18  minSdk 21  targetSdk 35
+
+SHA-256  D9B7D3A1C6A973B67AFCDB6EDAE61D0AB8FCC7A692645BE5B9E128BB037B5C3A
+MD5      3BF302CB7A8F2D7AE866F54F6361051D
